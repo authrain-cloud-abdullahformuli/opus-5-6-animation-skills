@@ -1,0 +1,24 @@
+{
+  "name": "animation-skills",
+  "version": "1.2.0",
+  "description": "Sixteen Opus 5.6 / Claude Code skills that make animations for reels, no footage needed: ps2, sims, roblox, anthropic, vox, low-poly, minecraft, zach-3d-films, kurzgesagt, dan-koe, zach-d-films, stick-figure, minimalistic-graphics, map-route, breakdown and graph. Rendered on your computer with HyperFrames, three.js and Playwright.",
+  "author": {
+    "name": "Abdullah Formuli",
+    "url": "https://github.com/authrain-cloud-abdullahformuli"
+  },
+  "homepage": "https://github.com/authrain-cloud-abdullahformuli/opus-5-6-animation-skills",
+  "repository": "https://github.com/authrain-cloud-abdullahformuli/opus-5-6-animation-skills",
+  "license": "MIT",
+  "keywords": [
+    "animation",
+    "hyperframes",
+    "instagram",
+    "kurzgesagt",
+    "low-poly",
+    "motion-graphics",
+    "opus-5-6",
+    "reels",
+    "three.js",
+    "voxel"
+  ]
+}
